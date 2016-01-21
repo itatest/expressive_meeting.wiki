@@ -8,6 +8,7 @@
 * [clmtrackr](https://github.com/auduno/clmtrackr)
  * Javascript library for precise tracking of facial features via Constrained Local Models
 * [Microsoft Project Oxford - Emotion API](https://www.projectoxford.ai/emotion)
+* [Google Cloud Vision API](https://cloud.google.com/vision/)
 
 # 音声認識
 * [Web Speach API](http://www.cyokodog.net/blog/web-speechi-api/)
